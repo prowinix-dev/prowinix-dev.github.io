@@ -182,7 +182,7 @@ window.TRADUCTIONS_ES = {
     '<strong>🚧 Proyecto en desarrollo.</strong> ELIA continúa el trabajo realizado en NOVAIA: donde NOVAIA conversa en el navegador, ELIA <strong>pasa a la acción</strong> directamente en el ordenador.',
   'elia-cap1': 'Supervisión y control del PC desde el teléfono',
   'elia-cap2': 'Ajustes: motores de IA y gestión multiordenador',
-  'video-elia-titre': 'ELIA en movimiento · vista previa animada',
+  'video-elia-titre': 'ELIA en vídeo · 7 segundos',
   'video-elia-aria': 'Demostración animada de ELIA: logotipo, control del PC y ajustes',
   'puce-ia': 'IA generativa',
   'puce-voix': 'Reconocimiento de voz',

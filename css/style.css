@@ -502,4 +502,4 @@ a.contact-valeur:hover { color: var(--turquoise); }
 .elia-captures img { width: 100%; height: auto; display: block; }
 .elia-captures figcaption { font-size: 13px; color: #9aa3b8; text-align: center; line-height: 1.45; }
 @media (max-width: 520px) { .elia-captures { gap: 12px; } .elia-captures figcaption { font-size: 12px; } }
-.video-elia .ecran img { display: block; width: 100%; height: auto; }
+.video-elia .ecran img, .video-elia .ecran video { display: block; width: 100%; height: auto; }

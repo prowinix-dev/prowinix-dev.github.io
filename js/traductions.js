@@ -184,7 +184,7 @@ window.TRADUCTIONS_EN = {
     '<strong>🚧 Work in progress.</strong> ELIA builds on the work done for NOVAIA: where NOVAIA converses in the browser, ELIA <strong>takes action</strong> directly on the computer.',
   'elia-cap1': 'Monitoring and controlling the PC from the phone',
   'elia-cap2': 'Settings: AI engines and multi-computer management',
-  'video-elia-titre': 'ELIA in motion · animated preview',
+  'video-elia-titre': 'ELIA on video · 7 seconds',
   'video-elia-aria': 'Animated demo of ELIA: logo, PC control and settings',
   'puce-ia': 'Generative AI',
   'puce-voix': 'Speech recognition',
