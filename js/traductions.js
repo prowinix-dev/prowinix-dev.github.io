@@ -5,7 +5,7 @@
 // Chaque clé correspond à un attribut data-i18n="clé" (texte) ou data-i18n-attr="attribut:clé".
 window.TRADUCTIONS_EN = {
   'document-titre': 'Gérard Wilfried BIHINA · Junior Full Stack Developer, networks & AI',
-  'document-description': 'Portfolio of Gérard Wilfried BIHINA (Winix), junior full stack web developer, IT maintenance technician and network administrator in Yaoundé, Cameroon. Creator of NOVAIA and the Sharingan Wi-Fi network.',
+  'document-description': 'Portfolio of Gérard Wilfried BIHINA (Winix), junior full stack web developer, IT maintenance technician and network administrator in Yaoundé, Cameroon. Creator of NOVAIA, the ELIA Windows assistant and the Sharingan Wi-Fi network.',
 
   // Navigation
   evitement: 'Skip to content',
@@ -44,7 +44,7 @@ window.TRADUCTIONS_EN = {
   'apropos-p1':
     'Trained at <strong>IAI Cameroon</strong> (African Institute of Computer Science), I cover the whole IT chain: I build <strong>websites and web applications</strong>, I <strong>repair and maintain</strong> computers and devices, and I <strong>configure and troubleshoot networks</strong>.',
   'apropos-p2':
-    "What drives me is understanding how things work in order to create new ones. That's how <strong>NOVAIA</strong>, my intelligent personal assistant, and <strong>Sharingan</strong>, the Wi-Fi network I deployed in my Nkoabang neighbourhood, came to life.",
+    "What drives me is understanding how things work in order to create new ones. That's how <strong>NOVAIA</strong>, my intelligent personal assistant, <strong>ELIA</strong>, my autonomous assistant built into Windows, and <strong>Sharingan</strong>, the Wi-Fi network I deployed in my Nkoabang neighbourhood, came to life.",
   'apropos-p3':
     "I'm looking for an <strong>internship or a job</strong> in a tech company, a startup, a web agency or an IT services company, where I can bring my energy and keep growing.",
   'val1-titre': 'Understand',
@@ -160,6 +160,34 @@ window.TRADUCTIONS_EN = {
   p2: 'Cable testing',
   p3: 'Packet Tracer mock-up',
 
+  'elia-type': 'Windows application · Artificial intelligence · In development',
+  'elia-sous': 'my autonomous personal assistant for Windows',
+  'elia-acronyme': '<strong>E</strong>ntité <strong>L</strong>ogique, <strong>I</strong>ntelligente et <strong>A</strong>utonome (Logical, Intelligent and Autonomous Entity)',
+  'elia-maquette-aria': 'ELIA mock-up: a Windows desktop with the assistant panel open',
+  'elia-m-statut': 'Listening…',
+  'elia-m1': 'ELIA, tidy up my downloads and open my project.',
+  'elia-m2': 'Done: 42 files sorted by type. Opening your project in the editor.',
+  'elia-m3': 'Scan the folder',
+  'elia-m4': 'Sort the files',
+  'elia-m5': 'Open the project',
+  'elia-p':
+    "<strong>ELIA</strong> is an AI-powered personal assistant built right into <strong>Windows</strong>. You talk or type to her as you would to a colleague: she understands the request, breaks it down into steps and <strong>acts autonomously</strong> on the computer, while asking for confirmation before any sensitive action.",
+  el1: 'Voice and text commands, with spoken answers',
+  el2: 'Built into Windows: opens and controls applications',
+  el3: 'Finds, tidies and organises files',
+  el4: 'System settings: volume, brightness, Wi-Fi, sleep',
+  el5: 'Multi-step tasks carried out autonomously',
+  el6: "Remembers the user's preferences and habits",
+  el7: 'Reminders and daily planning',
+  el8: 'Mandatory confirmation before any sensitive action',
+  'elia-encart':
+    '<strong>🚧 Work in progress.</strong> ELIA builds on the work done for NOVAIA: where NOVAIA converses in the browser, ELIA <strong>takes action</strong> directly on the computer.',
+  'puce-ia': 'Generative AI',
+  'puce-voix': 'Speech recognition',
+  'puce-synthese': 'Text-to-speech',
+  'puce-auto': 'Automation',
+  'puce-agent': 'Autonomous agent',
+
   // Services
   'serv-sur': '04 · What I can bring you',
   'serv-titre': 'Available for <span class="degrade">your needs</span>',
@@ -189,6 +217,9 @@ window.TRADUCTIONS_EN = {
   'e7-type': 'Personal project · 2026 · Ongoing',
   'e7-titre': 'Building NOVAIA',
   e7: 'From design (25 foundations) to a working demo: accounts, memory, real AI, security, plans, administration.',
+  'e8-type': 'Personal project · 2026 · Ongoing',
+  'e8-titre': 'Building ELIA',
+  e8: 'An autonomous AI assistant built into Windows: voice commands, app control, files and system settings.',
 
   // Contact
   'contact-sur': '06 · Contact',

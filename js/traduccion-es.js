@@ -3,7 +3,7 @@
 // Version espagnole du portfolio (même principe que traductions.js pour l'anglais).
 window.TRADUCTIONS_ES = {
   'document-titre': 'Gérard Wilfried BIHINA · Desarrollador Full Stack Junior, redes e IA',
-  'document-description': 'Portafolio de Gérard Wilfried BIHINA (Winix), desarrollador web full stack junior, técnico de mantenimiento informático y administrador de redes en Yaundé, Camerún. Creador de NOVAIA y de la red Wi-Fi Sharingan.',
+  'document-description': 'Portafolio de Gérard Wilfried BIHINA (Winix), desarrollador web full stack junior, técnico de mantenimiento informático y administrador de redes en Yaundé, Camerún. Creador de NOVAIA, de la asistente de Windows ELIA y de la red Wi-Fi Sharingan.',
 
   // Navegación
   evitement: 'Ir al contenido',
@@ -42,7 +42,7 @@ window.TRADUCTIONS_ES = {
   'apropos-p1':
     'Formado en el <strong>IAI Camerún</strong> (Instituto Africano de Informática), domino toda la cadena informática: creo <strong>sitios y aplicaciones web</strong>, <strong>reparo y mantengo</strong> ordenadores y equipos, y <strong>configuro y diagnostico redes</strong>.',
   'apropos-p2':
-    'Lo que me motiva es entender cómo funcionan las cosas para crear otras nuevas. Así nacieron <strong>NOVAIA</strong>, mi asistente personal inteligente, y <strong>Sharingan</strong>, la red Wi-Fi que desplegué en mi barrio de Nkoabang.',
+    'Lo que me motiva es entender cómo funcionan las cosas para crear otras nuevas. Así nacieron <strong>NOVAIA</strong>, mi asistente personal inteligente, <strong>ELIA</strong>, mi asistente autónoma integrada en Windows, y <strong>Sharingan</strong>, la red Wi-Fi que desplegué en mi barrio de Nkoabang.',
   'apropos-p3':
     'Busco <strong>prácticas o un empleo</strong> en una empresa tecnológica, una startup, una agencia web o una empresa de servicios informáticos, donde aportar mi energía y seguir creciendo.',
   'val1-titre': 'Comprender',
@@ -158,6 +158,34 @@ window.TRADUCTIONS_ES = {
   p2: 'Prueba de cables',
   p3: 'Maqueta en Packet Tracer',
 
+  'elia-type': 'Aplicación de Windows · Inteligencia artificial · En desarrollo',
+  'elia-sous': 'mi asistente personal autónoma para Windows',
+  'elia-acronyme': '<strong>E</strong>ntité <strong>L</strong>ogique, <strong>I</strong>ntelligente et <strong>A</strong>utonome (Entidad Lógica, Inteligente y Autónoma)',
+  'elia-maquette-aria': 'Maqueta de ELIA: un escritorio de Windows con el panel de la asistente abierto',
+  'elia-m-statut': 'Escuchando…',
+  'elia-m1': 'ELIA, ordena mis descargas y abre mi proyecto.',
+  'elia-m2': 'Hecho: 42 archivos clasificados por tipo. Abro tu proyecto en el editor.',
+  'elia-m3': 'Analizar la carpeta',
+  'elia-m4': 'Clasificar los archivos',
+  'elia-m5': 'Abrir el proyecto',
+  'elia-p':
+    '<strong>ELIA</strong> es una asistente personal basada en inteligencia artificial, integrada directamente en <strong>Windows</strong>. Le hablas o le escribes como a una compañera: entiende la petición, la divide en pasos y <strong>actúa de forma autónoma</strong> en el ordenador, pidiendo confirmación antes de cualquier acción delicada.',
+  el1: 'Órdenes por voz y por texto, con respuestas habladas',
+  el2: 'Integrada en Windows: abre y controla las aplicaciones',
+  el3: 'Búsqueda, orden y organización de archivos',
+  el4: 'Ajustes del sistema: volumen, brillo, Wi-Fi, suspensión',
+  el5: 'Tareas de varios pasos realizadas de forma autónoma',
+  el6: 'Memoria de las preferencias y hábitos del usuario',
+  el7: 'Recordatorios y organización del día',
+  el8: 'Confirmación obligatoria antes de cualquier acción delicada',
+  'elia-encart':
+    '<strong>🚧 Proyecto en desarrollo.</strong> ELIA continúa el trabajo realizado en NOVAIA: donde NOVAIA conversa en el navegador, ELIA <strong>pasa a la acción</strong> directamente en el ordenador.',
+  'puce-ia': 'IA generativa',
+  'puce-voix': 'Reconocimiento de voz',
+  'puce-synthese': 'Síntesis de voz',
+  'puce-auto': 'Automatización',
+  'puce-agent': 'Agente autónomo',
+
   // Servicios
   'serv-sur': '04 · Lo que puedo aportarte',
   'serv-titre': 'Disponible para <span class="degrade">tus necesidades</span>',
@@ -187,6 +215,9 @@ window.TRADUCTIONS_ES = {
   'e7-type': 'Proyecto personal · 2026 · En curso',
   'e7-titre': 'Creación de NOVAIA',
   e7: 'Del diseño (25 fundamentos) a una demo que funciona: cuentas, memoria, IA real, seguridad, planes, administración.',
+  'e8-type': 'Proyecto personal · 2026 · En curso',
+  'e8-titre': 'Creación de ELIA',
+  e8: 'Una asistente de IA autónoma integrada en Windows: órdenes por voz, control de aplicaciones, archivos y ajustes del sistema.',
 
   // Contacto
   'contact-sur': '06 · Contacto',

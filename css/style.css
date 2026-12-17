@@ -291,6 +291,62 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .forfaits strong { display: block; font-family: var(--titre); font-size: 1.25rem; color: #ff6b6b; }
 .forfaits span { font-size: 0.74rem; color: var(--texte-doux); line-height: 1.35; display: block; }
 
+/* ELIA : identité violet → magenta, maquette de bureau Windows dessinée en CSS */
+.degrade-elia { background: linear-gradient(120deg, #7c6cf2, #b36bff 50%, #ff6bc8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.bloc-elia .slogan { font-style: normal; letter-spacing: 0.02em; }
+.bloc-elia .slogan strong { color: #c49bff; }
+.ecran-elia { box-shadow: var(--ombre), 0 0 80px rgba(179, 107, 255, 0.2); }
+.bureau-elia {
+  position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+  background: radial-gradient(ellipse at 20% 15%, rgba(124, 108, 242, 0.35), transparent 55%), radial-gradient(ellipse at 85% 90%, rgba(255, 107, 200, 0.22), transparent 50%), #0b1022;
+}
+.elia-fenetres { position: absolute; left: 5%; top: 8%; width: 50%; display: grid; gap: 12px; }
+.elia-fenetre { height: 92px; border-radius: 8px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--bord); padding: 14px; display: grid; gap: 8px; align-content: start; }
+.elia-fenetre i { display: block; height: 7px; border-radius: 4px; background: rgba(255, 255, 255, 0.1); }
+.elia-fenetre i:nth-child(2) { width: 70%; } .elia-fenetre i:nth-child(3) { width: 45%; }
+.elia-fenetre-2 { height: 70px; width: 80%; margin-left: 14%; }
+.elia-panneau {
+  position: absolute; right: 3.5%; top: 6%; bottom: 15%; width: 40%; padding: 14px; border-radius: 14px; display: flex; flex-direction: column; gap: 9px;
+  background: rgba(16, 20, 42, 0.92); border: 1px solid rgba(179, 107, 255, 0.35); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(179, 107, 255, 0.15);
+}
+.elia-entete { display: flex; align-items: center; gap: 10px; }
+.elia-entete strong { display: block; font-family: var(--titre); font-size: 0.95rem; letter-spacing: 0.08em; }
+.elia-entete small { display: block; font-size: 0.68rem; color: #c49bff; }
+.elia-orbe {
+  position: relative; flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff 0, #d9b8ff 18%, #b36bff 45%, #6a4bd8 80%); box-shadow: 0 0 18px rgba(179, 107, 255, 0.8);
+  animation: elia-respire 3s ease-in-out infinite;
+}
+.elia-orbe span { position: absolute; inset: -5px; border-radius: 50%; border: 1px solid rgba(255, 107, 200, 0.6); animation: elia-onde-orbe 3s ease-out infinite; }
+@keyframes elia-respire { 50% { transform: scale(1.08); box-shadow: 0 0 26px rgba(255, 107, 200, 0.8); } }
+@keyframes elia-onde-orbe { from { transform: scale(0.9); opacity: 1; } to { transform: scale(1.6); opacity: 0; } }
+.elia-bulle { margin: 0; padding: 7px 10px; border-radius: 10px 10px 10px 3px; font-size: 0.68rem; line-height: 1.4; color: #dfe6f3; background: rgba(255, 255, 255, 0.06); border: 1px solid var(--bord); }
+.elia-bulle-moi { align-self: flex-end; max-width: 88%; border-radius: 10px 10px 3px 10px; background: linear-gradient(120deg, rgba(124, 108, 242, 0.45), rgba(255, 107, 200, 0.3)); border-color: transparent; }
+.elia-etapes { display: grid; gap: 4px; font-size: 0.64rem; color: var(--texte-doux); }
+.elia-etapes li { display: flex; align-items: center; gap: 6px; }
+.elia-etapes li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid #c49bff; flex-shrink: 0; }
+.elia-etapes li.fait::before { background: #c49bff; }
+.elia-etapes li.en-cours { color: var(--texte); }
+.elia-etapes li.en-cours::before { border-color: #ff6bc8; animation: elia-clignote 1.2s ease-in-out infinite; }
+@keyframes elia-clignote { 50% { background: #ff6bc8; } }
+.elia-onde { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 4px; height: 22px; }
+.elia-onde i { width: 4px; height: 30%; border-radius: 2px; background: linear-gradient(#ff6bc8, #7c6cf2); animation: elia-son 1.1s ease-in-out infinite; }
+.elia-onde i:nth-child(2) { animation-delay: 0.15s; } .elia-onde i:nth-child(3) { animation-delay: 0.3s; }
+.elia-onde i:nth-child(4) { animation-delay: 0.45s; } .elia-onde i:nth-child(5) { animation-delay: 0.3s; }
+.elia-onde i:nth-child(6) { animation-delay: 0.15s; } .elia-onde i:nth-child(7) { animation-delay: 0.05s; }
+@keyframes elia-son { 50% { height: 100%; } }
+.elia-barre-taches {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 9%; display: flex; align-items: center; justify-content: center; gap: 10px;
+  background: rgba(10, 14, 30, 0.85); border-top: 1px solid var(--bord);
+}
+.elia-barre-taches i { width: 18px; height: 18px; border-radius: 5px; background: rgba(255, 255, 255, 0.12); }
+.elia-barre-taches i:first-child { background: linear-gradient(135deg, #3b8eea, #14c8b4); }
+.elia-barre-taches .elia-icone-active { border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #b36bff 50%, #6a4bd8); box-shadow: 0 0 10px rgba(179, 107, 255, 0.9); }
+.elia-heure { position: absolute; right: 12px; font-size: 0.62rem; color: var(--texte-doux); }
+.encart-elia { border-color: rgba(255, 107, 200, 0.35); background: rgba(179, 107, 255, 0.08); }
+.etape-elia { background: linear-gradient(160deg, rgba(179, 107, 255, 0.1), rgba(255, 107, 200, 0.05)); }
+.etape-elia .etape-point { border-color: #ff6bc8; box-shadow: 0 0 14px rgba(255, 107, 200, 0.65); }
+
 /* En coulisses */
 .coulisses { margin-top: 64px; }
 .coulisses-titre { font-size: 1.3rem; margin-bottom: 18px; }
@@ -424,6 +480,12 @@ a.contact-valeur:hover { color: var(--turquoise); }
   .hero-actions .bouton { flex: 1 1 100%; justify-content: center; }
   .chiffre { padding: 22px 12px; }
   .contact-carte { padding: 16px; }
+  /* Maquette ELIA : panneau seul, plus lisible sur petit écran */
+  .bureau-elia { aspect-ratio: 4 / 5; }
+  .elia-fenetres { display: none; }
+  .elia-panneau { left: 5%; right: 5%; width: auto; top: 5%; bottom: 13%; }
+  .elia-bulle { font-size: 0.78rem; }
+  .elia-etapes { font-size: 0.74rem; }
 }
 
 /* ---------- Moins d'animations si l'utilisateur le demande ---------- */
