@@ -180,6 +180,8 @@ window.TRADUCTIONS_ES = {
   el8: 'Confirmación obligatoria antes de cualquier acción delicada',
   'elia-encart':
     '<strong>🚧 Proyecto en desarrollo.</strong> ELIA continúa el trabajo realizado en NOVAIA: donde NOVAIA conversa en el navegador, ELIA <strong>pasa a la acción</strong> directamente en el ordenador.',
+  'elia-cap1': 'Supervisión y control del PC desde el teléfono',
+  'elia-cap2': 'Ajustes: motores de IA y gestión multiordenador',
   'puce-ia': 'IA generativa',
   'puce-voix': 'Reconocimiento de voz',
   'puce-synthese': 'Síntesis de voz',

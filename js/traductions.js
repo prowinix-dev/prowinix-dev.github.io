@@ -182,6 +182,8 @@ window.TRADUCTIONS_EN = {
   el8: 'Mandatory confirmation before any sensitive action',
   'elia-encart':
     '<strong>🚧 Work in progress.</strong> ELIA builds on the work done for NOVAIA: where NOVAIA converses in the browser, ELIA <strong>takes action</strong> directly on the computer.',
+  'elia-cap1': 'Monitoring and controlling the PC from the phone',
+  'elia-cap2': 'Settings: AI engines and multi-computer management',
   'puce-ia': 'Generative AI',
   'puce-voix': 'Speech recognition',
   'puce-synthese': 'Text-to-speech',
